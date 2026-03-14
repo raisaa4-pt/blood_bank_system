@@ -1,0 +1,29 @@
+# Java Web App Gitignore
+## Compiled classes
+*.class
+
+## IDE
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+
+## Logs
+*.log
+logs/
+
+## DB
+*.sql.dump
+blood_bank.sql
+*.db
+config.properties
+
+## Target/Out
+target/
+out/
+
+## Dependencies
+WEB-INF/lib/*.jar
+*.war
+
